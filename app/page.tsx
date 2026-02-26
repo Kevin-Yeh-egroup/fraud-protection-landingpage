@@ -7,21 +7,6 @@ import { Card } from '@/components/ui/card'
 export default function Home() {
   return (
     <div className="min-h-screen bg-background text-foreground">
-      {/* Header */}
-      <header className="border-b border-border bg-card sticky top-0 z-50">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-primary-foreground font-bold">
-              🛡️
-            </div>
-            <span className="font-bold text-lg hidden sm:inline">防詐檢測</span>
-          </div>
-          <Button variant="default" className="gap-2">
-            登入 <ArrowRight className="w-4 h-4" />
-          </Button>
-        </div>
-      </header>
-
       {/* Hero Section */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-32">
         <div className="text-center max-w-3xl mx-auto">
@@ -46,9 +31,6 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16">
             <Button size="lg" className="text-base gap-2">
               👉 立即開始測驗 <ArrowRight className="w-5 h-5" />
-            </Button>
-            <Button size="lg" variant="outline" className="text-base">
-              了解更多
             </Button>
           </div>
 
@@ -237,47 +219,6 @@ export default function Home() {
           <p className="text-sm text-muted-foreground">只需 2–3 分鐘</p>
         </div>
       </section>
-
-      {/* Footer */}
-      <footer className="border-t border-border bg-card py-12">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8">
-            <div>
-              <h4 className="font-semibold mb-4">關於</h4>
-              <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><a href="#" className="hover:text-foreground transition">關於我們</a></li>
-                <li><a href="#" className="hover:text-foreground transition">聯絡我們</a></li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-semibold mb-4">資源</h4>
-              <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><a href="#" className="hover:text-foreground transition">防詐指南</a></li>
-                <li><a href="#" className="hover:text-foreground transition">常見問題</a></li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-semibold mb-4">政策</h4>
-              <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><a href="#" className="hover:text-foreground transition">隱私政策</a></li>
-                <li><a href="#" className="hover:text-foregroup transition">使用條款</a></li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-semibold mb-4">關注我們</h4>
-              <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><a href="#" className="hover:text-foreground transition">Facebook</a></li>
-                <li><a href="#" className="hover:text-foreground transition">Instagram</a></li>
-              </ul>
-            </div>
-          </div>
-          <div className="border-t border-border pt-8">
-            <p className="text-center text-sm text-muted-foreground">
-              © 2024 詐騙防禦能力檢測。保護自己，從了解自己開始。
-            </p>
-          </div>
-        </div>
-      </footer>
     </div>
   )
 }
