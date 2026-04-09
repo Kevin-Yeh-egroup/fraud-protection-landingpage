@@ -421,6 +421,11 @@ export default function Home() {
                     title="知識庫"
                     description="快速查找知識與經驗"
                   />
+                  <FamilyFinFeatureCard
+                    href="https://www.familyfinhealth.com/online-consultation"
+                    title="免費個人線上財務諮詢"
+                    description="可以免費在線上與財務健康諮詢師討論"
+                  />
                 </div>
               </div>
             </div>
